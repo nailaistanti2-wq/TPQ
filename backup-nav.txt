@@ -1,0 +1,23 @@
+        <nav>
+            <div class="logo-container">
+                <img src="logo tpa.jpeg" alt="Logo" class="logo">
+                <!-- namaTPQ -->
+                <h3>TAMAN PENDIDIKAN AL-QUR'AN<br>TPQ DARUSSALAM </h3>
+            </div>
+                <!-- ini link navigasi -->
+            <ul class="nav-links"> 
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Profile</a>
+                    <ul class="dropdown">
+                    <li><a href="#">Sejarah</a></li>
+                    <li><a href="#">Visi Misi</a></li>
+                    <li><a href="#">Profile Pengasuh</a></li>
+                    <li><a href="#">Tenaga Pendidik</a></li>
+                </ul>
+                </li>
+                <li><a href="#">Berita</a></li>
+                <li><a href="#">Program</a></li>
+                <li><a href="#">Fasilitas</a></li>
+                <li><a href="#">Kontak</a></li>
+            </ul>
+        </nav>
